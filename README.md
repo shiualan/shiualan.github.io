@@ -1,2 +1,3 @@
-# shiualan.github.io
-Public Facing Webstie
+# Random Stuff
+
+* [Mushroom Recipe](/Recipe/mushroom_soup.md)
