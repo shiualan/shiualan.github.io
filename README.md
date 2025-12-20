@@ -1,3 +1,3 @@
 # Random Stuff
 
-* [Mushroom Recipe](/Recipe/mushroom_soup.md)
+* [Mushroom Soup Recipe](/Recipe/mushroom_soup.md)
