@@ -29,6 +29,7 @@ Mushroom Soup
 You can add a blob of whipped cream or crème fraiche into the bowl, and sprinkle with parsley. I love mushroom soup!
 
 # Nutrition Facts
+
 |Nutrition|Amount Per Serving|% Daily Value|
 |-|-|-|
 |Calories|218|10%|
@@ -41,3 +42,4 @@ You can add a blob of whipped cream or crème fraiche into the bowl, and sprinkl
 |Sugars|5.8g||
 |Protein|5.9g|11%|
 |Cholesterol|46.6mgs|15%|
+
