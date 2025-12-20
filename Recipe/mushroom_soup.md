@@ -1,8 +1,9 @@
 Mushroom Soup
 =============
 
-[![Watch the Video](https://img.youtube.com/vi/vu421iK5xU4/0.jpg)](https://www.youtube.com/watch?v=vu421iK5xU4)  
-[Original URL](https://titlisbusykitchen.com/recipe/mushroom-soup)
+{% include youtube.html id="vu421iK5xU4" %}
+
+[Original URL](https://titlisbusykitchen.com/recipe/mushroom-soup) - I am merely taking an archived copy of the website for easy reference.
 
 # Ingredients
 - 500 g (16 oz) sliced mushrooms (use whatever mushrooms you like!). Keep a few back to add texture to the final soup.
